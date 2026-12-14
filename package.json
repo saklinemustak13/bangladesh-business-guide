@@ -1,0 +1,14 @@
+{
+  "name": "bangladesh-business-guide",
+  "version": "1.0.0",
+  "description": "A free step-by-step guide to starting and growing a business in Bangladesh: 10 levels from first idea to master, a break-even calculator in taka, legal setup (trade licence, TIN, VAT, DBID, RJSC), marketing, operations and finance.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "author": "Md Sakline Mostak",
+  "license": "MIT"
+}
